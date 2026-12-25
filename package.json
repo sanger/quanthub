@@ -47,7 +47,7 @@
     "cypress": "^15.21.1",
     "cypress-file-upload": "^5.0.8",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-cypress": "^6.4.4",
     "eslint-plugin-vue": "^10.13.0",
     "esm": "^3.2.25",
